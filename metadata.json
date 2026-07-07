@@ -1,0 +1,6 @@
+{
+  "name": "ScienceMUN",
+  "description": "Comprehensive Science Model United Nations platform with debate management, research centre, learning management system, forums, messaging, and multi-role administrative portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
